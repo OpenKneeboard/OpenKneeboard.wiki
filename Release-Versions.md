@@ -11,6 +11,7 @@ for a particular bug report, or to verify it's actually the tagged release.
 * Beta4: v1.1.0.591
 * v1.1.0.606
 * v1.1.1.617
+* v1.1.2.658
 
 ## v1.0
 
