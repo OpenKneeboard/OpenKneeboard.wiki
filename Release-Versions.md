@@ -12,6 +12,7 @@ for a particular bug report, or to verify it's actually the tagged release.
 * Beta5: v1.2.0.761
 * Beta6: v1.2.0.781
 * v1.2.0.794
+* v1.2.1.801
 
 ## v1.1
 
