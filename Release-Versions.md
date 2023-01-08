@@ -5,16 +5,10 @@ for a particular bug report, or to verify it's actually the tagged release.
 
 ## v1.3
 
-* Beta1: v1.3.0.858
+* v1.3.0.1084
 
 ## v1.2
 
-* Beta1: v1.2.0.699
-* Beta2: v1.2.0.714
-* Beta3: v1.2.0.742
-* Beta4: v1.2.0.759
-* Beta5: v1.2.0.761
-* Beta6: v1.2.0.781
 * v1.2.0.794
 * v1.2.1.801
 * v1.2.2.823
@@ -22,10 +16,6 @@ for a particular bug report, or to verify it's actually the tagged release.
 
 ## v1.1
 
-* Beta1: v1.1.0.553
-* Beta2: v1.1.0.573
-* Beta3: v1.1.0.576
-* Beta4: v1.1.0.591
 * v1.1.0.606
 * v1.1.1.617
 * v1.1.2.658
