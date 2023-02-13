@@ -8,6 +8,7 @@ for a particular bug report, or to verify it's actually the tagged release.
 * v1.3.0.1084
 * v1.3.1.1104
 * v1.3.2.1147
+* v1.3.3.1166
 
 ## v1.2
 
