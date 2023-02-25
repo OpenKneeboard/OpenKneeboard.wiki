@@ -3,6 +3,10 @@
 OpenKneeboard version numbers are `a.b.c.d`, where `d` is the GitHub Actions run number. This can be used to find the exact build used
 for a particular bug report, or to verify it's actually the tagged release.
 
+## v1.4
+
+* beta2: v1.4.0.1250
+
 ## v1.3
 
 * v1.3.0.1084
