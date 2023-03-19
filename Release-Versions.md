@@ -5,7 +5,7 @@ for a particular bug report, or to verify it's actually the tagged release.
 
 ## v1.4
 
-* v1.4.0: v1.4.0.1354
+* v1.4.0.1365
 
 <details>
 <summary>Betas</summary>
