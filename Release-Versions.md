@@ -5,6 +5,10 @@ for a particular bug report, or to verify it's actually the tagged release.
 
 ## v1.4
 
+* v1.4.0: v1.4.0.1354
+
+<details>
+<summary>Betas</summary>
 * beta1: v1.4.0.1235
 * beta2: v1.4.0.1250
 * beta3: v1.4.0.1286
@@ -16,7 +20,7 @@ for a particular bug report, or to verify it's actually the tagged release.
 * beta9: v1.4.0.1338
 * beta10: v1.4.0.1350
 * beta11: v1.4.0.1357
-* v1.4.0: v1.4.0.1354
+</details>
 
 ## v1.3
 
