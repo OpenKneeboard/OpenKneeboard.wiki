@@ -5,11 +5,18 @@ for a particular bug report, or to verify it's actually the tagged release.
 
 ## v1.4
 
+* beta1: v1.4.0.1235
 * beta2: v1.4.0.1250
+* beta3: v1.4.0.1286
 * beta4: v1.4.0.1299
 * beta5: v1.4.0.1302
 * beta6: v1.4.0.1313
+* beta7: v1.4.0.1321
+* beta8: v1.4.0.1335
 * beta9: v1.4.0.1338
+* beta10: v1.4.0.1350
+* beta11: v1.4.0.1357
+* v1.4.0: v1.4.0.1354
 
 ## v1.3
 
